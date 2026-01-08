@@ -1,16 +1,24 @@
 ## Hi there 👋
 
-<!--
-**abhisheksharma13dev/AbhishekSharma13Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Abhishek – DevOps Journey 🚀
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
+This space represents my focused journey into DevOps and Cloud engineering,
+with hands-on practice, learning, and real-world workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👋 About Me
+I am a Computer Science postgraduate with a strong focus on DevOps and Cloud technologies.
+I am building practical skills in automation, containerization, CI/CD pipelines,
+and cloud fundamentals to become a job-ready DevOps Engineer.
+
+## 🚀 DevOps Snapshot
+- 🔭 Currently working on hands-on DevOps practice, automation, and mini projects  
+- 🌱 Learning Docker, CI/CD pipelines, and Cloud fundamentals (GCP)  
+- 👯 Open to collaborating on beginner-friendly DevOps and Cloud projects  
+- 🤔 Exploring real-world DevOps workflows and best practices  
+- 💬 Ask me about Linux basics, Git, Docker fundamentals, and CI/CD concepts  
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/abhishek-sharma-1b4639222/) | [GitHub](https://github.com/abhisheksharma13dev)
+
+
+
+
